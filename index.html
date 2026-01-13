@@ -1,38 +1,53 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Catalog Viewer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Catalog Viewer</title>
 
-  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 
-  <script src="https://unpkg.com/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
-  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
-  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 </head>
 
 <body>
 
 <div id="black-bg"></div>
 
-<div id="viewer">
-
-  <div id="page-search">
-    <input id="page-input" type="number" min="1" placeholder="Page">
+<!-- DESKTOP VIEWER -->
+<div id="desktop-viewer">
+  <div id="page-search-desktop">
+    <input id="page-input" type="number" min="1" placeholder="Enter page number">
     <button id="goto-page">Go</button>
     <button id="fullscreen-btn">⛶</button>
   </div>
 
-  <div id="page-indicator"></div>
-  <div id="thumbs"></div>
+  <div id="desktop-stage"></div>
 
-  <div id="catalog">
-    <div id="page-stage"></div>
+  <div id="desktop-bottom">
+    <div id="desktop-thumbs"></div>
+    <div id="page-indicator-desktop">Page 1 / 287</div>
   </div>
-
 </div>
 
-<script src="script.js?v=2"></script>
+<!-- MOBILE VIEWER -->
+<div id="mobile-viewer">
+  <div id="page-search-mobile">
+    <input id="page-input-mobile" type="number" min="1" placeholder="Enter page number">
+    <button id="goto-page-mobile">Go</button>
+    <button id="fullscreen-btn-mobile">⛶</button>
+  </div>
+
+  <div id="mobile-stage"></div>
+
+  <div id="mobile-bottom">
+    <div id="mobile-thumbs"></div>
+    <div id="page-indicator-mobile">Page 1 / 287</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
