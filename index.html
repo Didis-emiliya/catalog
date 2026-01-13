@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Web Catalog Viewer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Catalog Viewer</title>
 
-<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 
-<script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
-<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
-<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 </head>
 
 <body>
@@ -18,23 +18,21 @@
 
 <div id="viewer">
 
-  <!-- UI -->
   <div id="page-search">
-    <input id="page-input" type="number" min="1" placeholder="Enter page number">
+    <input id="page-input" type="number" min="1" placeholder="Page">
     <button id="goto-page">Go</button>
     <button id="fullscreen-btn">⛶</button>
   </div>
 
-  <div id="page-indicator">Page 1 / 287</div>
+  <div id="page-indicator"></div>
   <div id="thumbs"></div>
 
-  <!-- Catalog stage -->
   <div id="catalog">
     <div id="page-stage"></div>
   </div>
 
 </div>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
